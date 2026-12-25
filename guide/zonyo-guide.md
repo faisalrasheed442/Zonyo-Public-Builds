@@ -13,8 +13,8 @@ zonyo is the till and the lock for a gaming café, cyber café or esports lounge
   screen the moment their time runs out. Only staff can open it again.
 
 Everything runs on your own network. There is no cloud, no account and no subscription, and running the café needs no
-internet. The one exception is updates: a gaming PC needs the internet to check an update's fingerprint before it installs
-it.
+internet. Updates do: the Server downloads them, and a gaming PC needs the internet for a moment to check one before it
+installs it.
 
 This guide takes you from nothing to your first customer, then explains every part of the app. If you are setting up for
 the first time, read **Part 1** and **Part 2**. The rest is there when you need it.
@@ -85,6 +85,8 @@ shown is demo content: the café, its PCs, the customers' sessions and the takin
 44. [Customer accounts and credit](#44-customer-accounts-and-credit)
 45. [Signing in on a gaming PC](#45-signing-in-on-a-gaming-pc)
 46. [The game launcher](#46-the-game-launcher)
+47. [The games on each PC](#47-the-games-on-each-pc)
+48. [Your games on the lock screen](#48-your-games-on-the-lock-screen)
 
 ---
 
@@ -115,8 +117,19 @@ you.
 
 ## 3. The first start and your recovery key
 
-The first time zonyo Server opens, the Floor is empty and shows how to add your first station, with a short checklist on
-the right.
+The first time zonyo Server opens, it asks a few questions. The languages and the currency are already filled in from the
+language and country Windows is set to. You can change every answer later in **Settings**.
+
+![Welcome to zonyo: the questions at the first start](images/welcome.png)
+
+1. **Language of this app (Server)** is for you and your staff, **Language on gaming PCs** for your customers.
+2. **Charge customers:** Yes, or No for a club that does not charge (see
+   [section 20](#20-free-sessions-a-club-that-does-not-charge)).
+3. Choose your **Currency** and type your price for an hour under **Default rate per hour**.
+4. Click **Start**.
+
+Behind the questions, the Floor is still empty. It shows how to add your first station, with a short checklist on the
+right.
 
 ![The first start: three ways to add a station and a checklist before the first customer](images/first-run.png)
 
@@ -125,7 +138,7 @@ the right.
    installing the Client on each gaming PC, your **recovery key**, and the default price. Each item that needs you has a
    button next to it.
 
-At the first start zonyo also shows your **recovery key**. Please read this screen.
+Right after the questions, zonyo shows your **recovery key**. Please read this screen.
 
 ![The recovery key, shown at the first start](images/recovery-key.png)
 
@@ -198,7 +211,7 @@ The Floor is zonyo Server's main screen.
    connected.
 2. **The numbers line:** PCs online, free now, ending soon, waiting to be settled, money on PCs that stopped answering,
    and today's takings. Amber and red appear only where something needs you.
-3. **Filters:** All, Needs you, Playing, Free and Off.
+3. **Filters:** All, Needs you, To settle, Playing, Free and Off.
 4. **Find a station.** Press `/` and type a name or number.
 5. **A station.** Its little screen shows the time left or the amount to collect, in its status colour. A station that
    needs you has its one action right underneath, such as **Settle Rs 300**, **Add time** or **Lock again**.
@@ -213,9 +226,9 @@ Click any station to fill the side panel:
    press it.
 3. Quick changes: **+15 min**, **+30 min**, **+1 hr**, and **−** to take time off. The customer keeps playing.
 
-Below them: when it started and ends, how it is billed, its address and MAC, and buttons such as **Lock now**,
-**Message**, **View screen**, **End & settle**, **Edit** and **Remove**. You can also right-click any station for the
-same actions.
+Below them: buttons such as **End & settle**, **Message**, **View screen** and **Lock now**, then when it started and ends
+and how it is billed. **More** has the rest, such as **Edit details…** and **Remove…**, and **About this PC** shows its
+address and MAC. You can also right-click any station for the same actions.
 
 Prefer bigger cards? Switch the view:
 
@@ -237,10 +250,12 @@ Click a free station, then **Start session** in the side panel (or right-click i
 
 ![Starting a session by the hour](images/start-session.png)
 
-1. Choose how to bill: **By the hour**, **Package** or **Prepaid**.
-2. Pick how long: 15 minutes to 3 hours, or type an exact number of minutes under **Exact time**. You can also change the
-   **Rate for this session**.
-3. Check what the customer pays and when the time ends. The bill is rounded once, on the final total.
+1. Choose how to bill: **By the hour**, **Package**, **Prepaid** or **Pay at the end** (see
+   [section 43](#43-pay-at-the-end-no-set-time)).
+2. Pick how long: 15 minutes to 3 hours, or type any number of minutes in the large box. **Other price for this session**
+   changes the price of an hour for this customer only.
+3. Check what the customer pays and when the time ends. The price of time is rounded once, on the final total. A
+   package or an amount paid in advance is charged exactly as agreed.
 4. Click **Start**. The PC unlocks at once and the countdown appears on its screen.
 
 By the hour is billed by the minute at the station's hourly rate. If the customer stops early, they pay for the time they
@@ -267,7 +282,7 @@ For a pay-first counter: the customer hands over money and zonyo works out how l
 ![Starting a prepaid session](images/start-prepaid.png)
 
 1. Click **Prepaid**.
-2. Pick the amount paid, or type it under **Amount paid**.
+2. Pick the amount paid, or type it under **Amount paid now**.
 3. zonyo shows how much time that buys and when it ends. Click **Start**.
 
 The money is collected now. When the session ends, zonyo only asks for anything still owed, so a prepaid customer is never
@@ -312,7 +327,7 @@ For a prepaid customer who has already paid, there is nothing more to collect:
 ## 12. Cancel a bill
 
 If a customer walks out without paying, staff made a mistake, or it was a test, cancel the bill instead of settling it.
-Click the station, then **Cancel bill…** in the side panel.
+Click the station whose time is up, then **More** → **Cancel bill…** in the side panel.
 
 ![Cancelling a bill](images/void.png)
 
@@ -359,7 +374,8 @@ Click **Stations** in the menu.
 ![The Stations page](images/stations.png)
 
 1. **Stations** lists every gaming PC and console with its type, status and hourly price. New PCs waiting for a number
-   appear at the top.
+   appear at the top. Each is already offered a free number: change it if you like, add a name, and click **Assign**.
+   When several are waiting, **Number them all** gives every PC the number on its card.
 
 Use **Add a gaming PC** for a PC that did not appear on its own (see [section 5](#5-when-a-pc-does-not-appear)), and
 **Add a console or table** for anything that cannot run the Client (see
@@ -367,7 +383,7 @@ Use **Add a gaming PC** for a PC that did not appear on its own (see [section 5]
 
 ## 16. Number, name and price a station
 
-Click **Edit** on a station (or **Edit** in the side panel).
+Click **Edit** on a station (or **More** → **Edit details…** in the side panel).
 
 ![Editing a station](images/station-edit.png)
 
@@ -409,12 +425,14 @@ Click **Settings** in the menu, then **Billing**.
 2. **Charge customers:** Yes, or No for a club that does not charge (see
    [section 20](#20-free-sessions-a-club-that-does-not-charge)).
 3. **Default rate per hour**, used by every station that does not have its own price.
-4. **Currency:** 60 to choose from, each written the local way, such as "Rs 1,500", "1 500 ₽" or "1 500 €".
-5. **Round the final bill to**, such as 10. Under **Rounding**, choose **To the nearest step** or **Always up**. The bill is
-   rounded once, on the total, so three 10-minute extensions never cost more than one 30-minute extension.
+4. **Currency:** 148 to choose from, each written the local way, such as "Rs 1,500", "1 500 ₽" or "1 500 €".
+5. **Round the final bill to**, such as 10 rupees, or 0.10 in a currency with cents. Under **Rounding**, choose **To the nearest step** or **Always up**. The
+   price of time is rounded once, on the total, so three 10-minute extensions never cost more than one 30-minute
+   extension. A package or an amount paid in advance is charged exactly as agreed.
 6. Click **Save changes**.
 
-What you type on any tab is kept until you click **Save changes**.
+What you type on any tab is kept until you click **Save changes**. Until then, a line at the bottom says what is not
+saved, and Settings in the menu has a dot. **Undo** puts back what was there.
 
 ## 19. Packages
 
@@ -428,7 +446,7 @@ Click **Packages** in the menu.
 4. Click **Add package**.
 
 Your packages appear below. **Take off sale** hides one from the Start sheet without deleting it; **Put on sale** brings
-it back. Packages also appear on the web companion.
+it back, and so does **Undo** in the notice right after. Packages also appear on the web companion.
 
 ## 20. Free sessions: a club that does not charge
 
@@ -448,7 +466,8 @@ Click **Reports** in the menu.
 
 ![Reports](images/reports.png)
 
-1. Choose the range: **Today**, **Yesterday**, **This month** or **This year**.
+1. Choose the range: **Today**, **Yesterday**, **This month**, **Last month**, **This year**, **Last year**, or
+   **Choose dates…** for any two days.
 2. The totals: takings, time sold, the average session, and cancelled bills.
 3. Takings by day, then how it was sold (by the hour, packages, prepaid, consoles) and a table by station. Every
    breakdown adds up to the same total.
@@ -470,9 +489,15 @@ Click **Audit** in the menu.
 
 ![The audit log](images/audit.png)
 
-The audit log records who did what, and when: every staff PIN unlock, manual lock and unlock, session started and settled,
-time added or taken off, cancelled bill and silenced alarm, with the station and the details. Newest first. Nothing here
-can be edited.
+The audit log has a line for everything that touches money, time or access: sessions and bills, time added, taken off or
+given back, customers' credit, prices and settings, packages, stations, unlocks, the staff PIN and sign-ins on phones.
+Each line says when it was, which station, what it was before and after, and where it was done: at the counter, on a phone
+or at the gaming PC. Newest first. Nothing here can be edited.
+
+- **Check these first** shows only what an owner should look at: play nobody paid for, cancelled bills, money and time
+  given back or taken off, changed prices and settings, and wrong passwords.
+- Choose a day or a period, a station, or one kind of line. **Show older** goes back as far as you like.
+- **Export** writes every line that matches as an Excel or CSV file.
 
 ---
 
@@ -555,8 +580,8 @@ The gaming PCs speak at the important moments: welcome, 10 and 5 minutes left, t
 - **Spoken warnings:** one of 28 languages, **Same language as the gaming PCs**, or **Off**.
 - **Voice:** **Female** or **Male**.
 
-The voices are recorded by natural-sounding speakers and come inside the Client, so the gaming PCs need no internet to
-speak. A change reaches every PC within a second.
+The voices sound natural and come inside the Client, so the gaming PCs need no internet to speak. A change reaches every PC
+within a second.
 
 ## 28. Light and dark
 
@@ -641,9 +666,11 @@ Click **Settings**, then **Security**.
 ![Settings, Security](images/settings-security.png)
 
 1. **Web companion username.**
-2. **New web companion password**, typed twice. The web companion stays off until you set one.
-3. **Staff unlock PIN** (see [section 30](#30-the-staff-unlock-pin)).
+2. **Staff unlock PIN** (see [section 30](#30-the-staff-unlock-pin)).
+3. **New web companion password**, typed twice. The web companion stays off until you set one.
 4. **This Server's identity:** its Server ID, and the buttons **Show recovery key…** and **Use a recovery key…**.
+5. **Copies of your shop's data:** **Save a copy…** and **Restore a copy…** (see
+   [section 36](#36-your-data-and-daily-backups)).
 
 Click **Save changes**. Treat the counter PC itself as the key to the café: anyone who can use it can do everything zonyo
 can.
@@ -660,21 +687,22 @@ Type your key and click **Use this key**. Small mistakes such as lower case or m
 caught. Your gaming PCs reconnect by themselves within about two minutes and obey the new Server, with nothing to do on the
 PCs.
 
-To move to a new counter PC and keep your history too, copy the database across first (see
-[section 36](#36-your-data-and-daily-backups)).
+To keep your history too, restore a copy of your data on the new counter PC instead. Your recovery key is in it, so there is
+nothing to type (see [section 36](#36-your-data-and-daily-backups)).
 
 ## 34. The web companion on your phone
 
 The web companion is the Floor in a browser, for walking around the café. First set a password in
 **Settings → Security** (see [section 32](#32-security-settings)). Then, in zonyo Server, click **More** at the bottom of the
-menu → **Copy the web companion link**, and open that address on a phone or tablet on the café Wi-Fi. It looks like
-`http://192.168.1.10:48080`.
+menu → **Open it on a phone…** and point the camera of a phone or tablet on the café Wi-Fi at the code. Without a camera,
+type the address next to it. It looks like `http://192.168.1.10:48080`.
 
 ![The web companion on a phone: sign in, then the floor in light or dark](images/web-phone.png)
 
-Sign in with the username and password from Settings. You can start a session (by the hour, a package or prepaid), add
-time, end, lock, unlock, send a message and silence an alarm. Stations that need you are at the top. It follows the
-Server's language and your phone's light or dark setting.
+Sign in with the username and password from Settings. You can start a session (by the hour, a package, prepaid or pay at
+the end), add time, end, move, lock, unlock, send a message, silence an alarm and top up a customer's credit. After a power
+cut you can give everybody the lost time back from here too. Stations that need you are at the top. It follows the Server's
+language and your phone's light or dark setting.
 
 It works in any browser on your network, on a tablet or another PC too:
 
@@ -685,35 +713,55 @@ on until the default password is replaced.
 
 ## 35. Updates
 
-**zonyo Server** checks for updates by itself, but never installs one on its own. When a new version is out, the menu shows
-**Update ready**. Click it to read what is new, then click **Download and install**, and **Install and restart** once the
-download is done. You can also choose **Later** or **Skip this version**. To check now, click **More** → **Check for updates
-to this Server**.
+**zonyo Server** checks for updates by itself, but never installs one on its own. When a new version is out, a notice says so
+and a blue key with an arrow appears in the menu. Click it to read what is new, then click **Download and install**, and
+**Install and restart** once the download is done. You can also choose **Later** or **Skip this version**. To check now,
+click **More** → **Check for updates to this Server**.
 
-**The gaming PCs** update from the Server: right-click a PC → **Update this PC**, or **More** → **Update every gaming PC**.
+**The gaming PCs** follow by themselves once the Server is updated, six at a time. To start one yourself, right-click a PC →
+**Update this PC**, or **More** → **Update every gaming PC**.
 
 - A free PC updates at once, even at its lock screen, and comes back locked.
 - A PC with a customer or an unpaid bill updates as soon as it is settled. A PC that is switched off updates when it next
   connects. Nothing is ever interrupted mid-session.
-- No one has to click anything on the gaming PC. The update installs quietly behind the lock screen. The gaming PC needs
-  the internet for this, to check the update's fingerprint before installing it.
-- The side panel shows each PC's version and the update as it happens, and a notice says "PC 03 is now on …" when it is
-  back.
+- No one has to click anything on the gaming PC. It gets the file from the Server, needs the internet for a moment to check
+  it, and installs it quietly behind the lock screen.
+- The side panel shows each PC's version and the update as it happens, and a notice says when it is done.
 
 ## 36. Your data and daily backups
 
-Your billing database is a single file on the counter PC:
+Your shop's data (sessions, takings, customers, prices, settings and your recovery key) is in one folder on the counter PC:
 
-- Windows: `C:\ProgramData\ChronosGG\chronosgg-hub.sqlite`
-- Linux: `~/.local/share/ChronosGG/chronosgg-hub.sqlite`
+- Windows: `C:\ProgramData\ChronosGG`
+- Linux: `~/.local/share/ChronosGG`
 
 (The folder keeps its old name so upgrades never lose it.)
 
-**zonyo backs it up every day.** A copy goes into the `Backups` folder next to it, and the last 14 days are kept. To keep
-a copy somewhere else as well, copy that folder to a USB stick now and then.
+**zonyo copies it every day** into the `Backups` folder there, and keeps the last 14 days. It also checks every day that your
+data is sound. If anything is wrong with it, the Floor says so.
 
-To restore or move the database: quit zonyo Server (**More** → **Quit**), copy the database file into place, and start zonyo
-Server again.
+**Save a copy somewhere else too.** A broken disk takes the copies on it along. Now and then, open **Settings → Security**,
+click **Save a copy…** and choose a USB stick. You can do that while customers play. Keep the stick private, because your
+recovery key is in the copy.
+
+**Go back to a copy.** Open **Settings → Security** and click **Restore a copy…**. For each copy you see its date, how many
+sessions are in it and when the last one was. The newest copy is at the top, also when the PC's date was wrong for a while: a
+copy with an impossible date is named by its number of sessions instead. Click **Restore** next to the one you want. zonyo
+tells you what will happen and asks once. Then the Server closes and opens again by itself with that data. What came after
+the copy leaves the Server, but nothing is deleted: it is kept in the `Backups` folder.
+
+**Move to another counter PC:**
+
+1. On the old PC, click **Save a copy…** and choose a USB stick. Then quit zonyo Server there (**More** → **Quit**).
+2. On the new PC, install zonyo Server (see [section 2](#2-install-zonyo-server-on-the-counter-pc)) and open it.
+3. Plug in the stick. Open **Settings → Security**, click **Restore a copy…**, then **Choose a file…**, and choose the copy.
+4. Your gaming PCs find the new Server by themselves within about two minutes.
+
+Always use these two buttons. If you copy or replace the file `chronosgg-hub.sqlite` by hand, the newest sessions can be
+missing from it.
+
+**Before you install an older zonyo**, put back the copy that was made before the update. An older version does not know
+every currency of this one and rounds the amounts it cannot count.
 
 Nothing leaves your network: zonyo has no cloud and sends your data nowhere.
 
@@ -732,12 +780,20 @@ the PC and still locks on time. Click **Find this PC** in the side panel to reac
 **The web companion will not open.** Set a password in **Settings → Security** first. Make sure the phone is on the café
 Wi-Fi, not mobile data.
 
-**zonyo Server will not start.** It tells you why, for example that it is already open (look for its icon next to the
-clock). If it still does not start, restart the counter PC.
+**zonyo Server will not start.** It tells you why and what to do, for example that it is already open (look for its icon
+next to the clock) or that the disk is full. If your shop's data is damaged or missing, it offers you the copies of it. If it
+still does not start, restart the counter PC.
 
-**The counter PC broke.** Install zonyo Server on another PC and use your recovery key (see
-[section 33](#33-your-recovery-key-reinstalling-the-server)). Copy the database from the old disk or a backup to keep your
-history.
+**The Floor says your shop's data is damaged.** Click **Restore a copy…** there and choose the newest one. Do not wait: what
+you sell on damaged data can be lost (see [section 36](#36-your-data-and-daily-backups)).
+
+**The Server says another program is using the database.** A backup program or a database viewer has your shop's data open.
+Close that program and try again.
+
+**The counter PC broke.** Install zonyo Server on another PC and restore your newest copy there, from your USB stick or from
+the `Backups` folder of the old disk (see [section 36](#36-your-data-and-daily-backups)). Without a copy, use your recovery
+key: your gaming PCs obey the new Server, but your history is gone (see
+[section 33](#33-your-recovery-key-reinstalling-the-server)).
 
 ## 38. Uninstalling
 
@@ -771,6 +827,9 @@ cannot remove it.
 
 zonyo is free, and made by a small team at zylio. If something in this guide doesn't match your screen, tell us at
 [support@zylio.net](mailto:support@zylio.net).
+
+If zonyo Server has a problem again and again, send the file `server.log` along. It is in the `logs` folder of your shop's
+data (see [section 36](#36-your-data-and-daily-backups)) and says what went wrong.
 
 ---
 
@@ -903,10 +962,11 @@ Give customers one place to start your games. Click **Games** in the left bar.
 1. Type the game's name.
 2. Type the program's full path on the gaming PCs, for example `C:\Games\Steam\steam.exe`, and any arguments,
    for example `-applaunch 730` to open a Steam game directly.
-3. Click **Add game**. Use the arrows to change the order.
+3. Click **Add game**. Use the arrows to change the order. **Remove** takes a game out of the launcher; clicked by
+   mistake, **Undo** in the notice puts it back where it was.
 
 While a session is running, a small round key with a gamepad sits beside the timer on each gaming PC. Pressing it
-shows **Games**, which opens a grid of your games, each with its own icon, and a tile starts that game.
+shows **Games**, which opens a grid of your games, each with its cover or its icon, and a tile starts that game.
 
 ![Games on a gaming PC](images/client-launcher.png)
 
