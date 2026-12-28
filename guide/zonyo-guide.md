@@ -256,7 +256,9 @@ Click a free station, then **Start session** in the side panel (or right-click i
    changes the price of an hour for this customer only.
 3. Check what the customer pays and when the time ends. The price of time is rounded once, on the final total. A
    package or an amount paid in advance is charged exactly as agreed.
-4. Click **Start**. The PC unlocks at once and the countdown appears on its screen.
+4. **Customer (optional)** takes a name, if you like to know who is playing. It then stands beside the station on the
+   Floor and on the bill, and the search finds it. The gaming PC never shows it.
+5. Click **Start**. The PC unlocks at once and the countdown appears on its screen.
 
 By the hour is billed by the minute at the station's hourly rate. If the customer stops early, they pay for the time they
 actually played.
@@ -481,7 +483,8 @@ to save it.
 ![The same report exported to PDF, in English and in Russian](images/report-pdf.png)
 
 The PDF carries your shop's name, its headings are in the Server's language, prices are in your currency, and PC and
-staff names show correctly in any alphabet. The Excel file opens correctly in every language.
+staff names show correctly in any alphabet. The Excel file opens correctly in every language, and its
+second sheet lists every session: station, customer, start, minutes, way of billing and takings.
 
 ## 23. The audit log
 
